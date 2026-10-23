@@ -1,5 +1,5 @@
 ## Hi there 👋
-
+I'm looking forward to learn new technical skills every single day .
 <!--
 **nyashagupta-24/nyashagupta-24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
